@@ -9,33 +9,33 @@ body{
     font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",sans-serif;
     font-size:16px;
     line-height: 1.7;
-    color: #f2efe9;
-    background-color: #1c1b29;
+    color: #2a2b33;
+    background-color: #f7f4ec;
 }
 
 header{
     text-align: center;
     padding-bottom: 16px;
-    border-bottom:1px solid #3a3850;
+    border-bottom:1px solid #d8d2c4;
 }
 
 h1 {
     margin: 8px 0;
     font-size: 36px;
-    color: #e8b04a;
+    color: #8a5a00;
 }
 
 h2{
-    color: #e8b04a;
-    border-left: 6px solid #e8b04a;
+    color: #8a5a00;
+    border-left: 6px solid #8a5a00;
     padding-left:  12px;
 }
 a{
-    color: #8fd3ff;
+    color: #1a6fb0;
 }
 
 a:hover {
-    color:#ffffff;
+    color:#000000;
 }
 
 nav a{
@@ -55,7 +55,7 @@ th,
 td {
     padding: 10px 12px;
     text-align: left;
-    border-bottom: 1px solid #3a3850;
+    border-bottom: 1px solid #d8d2c4;
 }
 
 th {
@@ -63,22 +63,25 @@ th {
 }
 
 tr:hover td{
-    background-color: #2a2940;
 }
 .hot td {
-    color: #ffd98a;
+    color: #a66a00;
 }
 .new {
     display: inline-block;
     margin-left: 6xp;
     padding: 0 8px;
     font-size: 12px;
-    color: #1c1b29;
-    background-color: #e8b04a;
+    color: #ffffff;
+    background-color: #b87912;
     border-radius: 10px;
 }
 footer {
     margin-top: 32px;
     text-align:center;
-    color: #9a97b0;
+    color: #6b6880;
+}
+.price {
+    text-align: right;
+    font-weight: bold;
 }
