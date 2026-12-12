@@ -12,13 +12,12 @@ body{
     color: #2a2b33;
     background-color: #f7f4ec;
 }
-
-header{
+header {
     text-align: center;
     padding-bottom: 16px;
-    border-bottom:1px solid #d8d2c4;
+    margin-bottom: 20px;
+    border-bottom: 1px solid #d8d2c4;
 }
-
 h1 {
     margin: 8px 0;
     font-size: 36px;
@@ -59,17 +58,18 @@ td {
 }
 
 th {
-    color: #e8b04a;
+    color: #8a5a00;
 }
 
 tr:hover td{
+    background-color: #e3f2e1;
 }
 .hot td {
     color: #a66a00;
 }
 .new {
     display: inline-block;
-    margin-left: 6xp;
+    margin-left: 6px;
     padding: 0 8px;
     font-size: 12px;
     color: #ffffff;
@@ -84,4 +84,83 @@ footer {
 .price {
     text-align: right;
     font-weight: bold;
+    white-space: nowrap;
+}
+/*第五课：布局和手机适配 */
+html {
+    scroll-behavior:smooth;
+}
+img {
+    max-width: 100%;
+    height: auto;
+}
+header, main, footer {
+    max-width: 1100px;
+    margin-left: auto;
+    margin-right: auto;   
+}
+nav {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+
+}
+.cards {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.card {
+    flex: 1 1 320px;
+    margin: 0;
+    padding: 8px 20px 20px;
+    background-color: #ffffff;
+    border: 1px solid #e8e2d5;
+    border-radius: 12px;
+}
+
+#special {
+  flex: 2 1 420px;
+}
+
+.tips {
+    margin-top: 20px;
+    padding: 8px 20px 12px;
+    background-color: #ffffff;
+    border: 1px solid #e8e2d5;
+    border-radius: 12px;
+}
+/* 让列表和表格视觉统一 */
+
+.card ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.card li {
+    display: flex;
+    justify-content: space-between;
+    padding: 10px 12px;
+    border-bottom: 1px solid #d8d2c4;
+}
+
+.card li:hover {
+    /*列表的表头行：加粗、深色，和表格表头统一*/
+    .card li.list-head {
+        font-weight: bold;
+        clolor:#8a5a00;
+    }
+    /*表头行不要跟着鼠标变绿*/
+    .card li.list-head:hover {
+        background-color:transparent;
+    }
+    background-color: #e3f2e1;
+}
+@media (max-width: 600px) {
+    body {padding: 12px;font-size: 15px;}
+    h1 {font-size: 28px; }
+    th, td {padding: 8px 6px; }
+    .card li {padding: 8px 6px; }
 }

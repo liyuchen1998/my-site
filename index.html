@@ -18,44 +18,69 @@
         <a href="#howto">点单小贴士</a>
       </nav>
     </header>
-    <main>
-      <section id="special">
-        <h2>招牌特调</h2>
-        <p>由调酒师现场调制，<strong>口味可以按你的喜好调整</strong></p>
-               <table>
-          <thead>
-            <tr>
-              <th>名称</th>
-              <th class="price">价格</th>
-              <th>口味</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr>
-              <td>古典</td>
-              <td class="price">68</td>
-              <td>醇厚、微甜</td>
-            </tr>
-            <tr>
-              <td>威士忌酸</td>
-              <td class="price">72</td>
-              <td>酸、清爽</td>
-            </tr>
-            <tr class="hot">
-              <td>烟熏威士忌酸 <span class="new">新品</span></td>
-              <td class="price">78</td>
-              <td>烟熏、酸</td>
-            </tr>
-            <tr>
-              <td>内格罗尼</td>
-              <td class="price">76</td>
-              <td>苦、浓郁</td>
-            </tr>
-          </tbody>
-        </table>
-      </section>
+        <main>
+      <div class="cards">
+        <section id="special" class="card">
+          <h2>招牌特调</h2>
+          <p>由调酒师现场调制，<strong>口味可以按你的喜好调整</strong></p>
+          <table>
+            <thead>
+              <tr>
+                <th>名称</th>
+                <th class="price">价格</th>
+                <th>口味</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>古典</td>
+                <td class="price">68</td>
+                <td>醇厚、微甜</td>
+              </tr>
+              <tr>
+                <td>威士忌酸</td>
+                <td class="price">72</td>
+                <td>酸、清爽</td>
+              </tr>
+              <tr class="hot">
+                <td> <span class="new">新品</span></td>
+                <td>烟熏威士忌</td>
+                <td class="price">78</td>
+                <td>烟熏、酸</td>
+              </tr>
+              <tr>
+                <td>内格罗尼</td>
+                <td class="price">76</td>
+                <td>苦、浓郁</td>
+              </tr>
+            </tbody>
+          </table>
+        </section>
 
-      <section id="howto">
+        <section id="beer" class="card">
+          <h2>精酿啤酒</h2>
+          <ul>
+            <li class="list-head">
+              <span>名称</span>
+              <span class="price">价格</span>
+            </li>
+           <li><span>小麦白啤（330ml）</span><span class="price">32元</span></li>
+            <li><span>IPA（330ml）</span><span class="price">38元</span></li>
+            <li><span>世涛黑啤（330ml）</span><span class="price">38元</span></li>
+          </ul>
+        </section>
+
+        <section id="soft" class="card">
+          <h2>无酒精饮品</h2>
+          <ul>
+            <li><span>青柠苏打</span><span class="price">22元</span></li>
+            <li><span>气泡柠檬茶</span><span class="price">26元</span></li>
+            <li><span>鲜榨橙汁</span><span class="price">28元</span></li>
+          </ul>
+        </section>
+      </div>
+
+      <section id="howto" class="tips">
         <h2>点单小贴士</h2>
         <ol>
           <li>先告诉我们你喜欢的口味：酸、甜、苦，还是烟熏。</li>
